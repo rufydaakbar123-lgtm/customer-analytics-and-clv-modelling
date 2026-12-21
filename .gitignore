@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Data & outputs
+data/raw/*.csv
+data/processed/*.csv
+*.xlsx
+
+# SAS
+*.log
+*.lst
+*.sas7bdat
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
